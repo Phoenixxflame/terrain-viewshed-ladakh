@@ -1,0 +1,82 @@
+{
+  "viewshed": {
+    "study_area": "Leh\u2013Ladakh reach, upper Indus valley, Ladakh, India",
+    "crs": "EPSG:32643",
+    "resolution_m": 30.0,
+    "viewshed_provider": "qgis_process (gdal:viewshed)",
+    "observer": {
+      "lon": 77.5579,
+      "lat": 34.2774,
+      "name": "Summit OP (Leh basin, ~5.6 km)"
+    },
+    "observer_ground_elev_m": 5604.0,
+    "observer_height_m": 15.0,
+    "observer_eye_elev_m": 5619.0,
+    "target_height_m": 2.0,
+    "max_radius_km": 25.0,
+    "visible_area_km2": 188.48,
+    "aoi_area_km2": 8173.81,
+    "sensor_range_area_km2": 1963.53,
+    "pct_of_aoi_visible": 2.31,
+    "pct_of_range_visible": 9.6,
+    "earth_curvature_k": 0.13
+  },
+  "sightlines": {
+    "n_targets": 5,
+    "n_visible": 3,
+    "n_obstructed": 2,
+    "targets": [
+      {
+        "name": "Leh airfield",
+        "visible": true,
+        "distance_km": 15.73,
+        "target_ground_m": 3256.9,
+        "target_height_m": 0.0
+      },
+      {
+        "name": "Khardung ridge",
+        "visible": true,
+        "distance_km": 4.34,
+        "target_ground_m": 5360.6,
+        "target_height_m": 0.0
+      },
+      {
+        "name": "Choglamsar",
+        "visible": true,
+        "distance_km": 21.0,
+        "target_ground_m": 3230.8,
+        "target_height_m": 0.0
+      },
+      {
+        "name": "Saboo valley",
+        "visible": false,
+        "distance_km": 16.63,
+        "target_ground_m": 3622.3,
+        "target_height_m": 0.0
+      },
+      {
+        "name": "Nimmu bend",
+        "visible": false,
+        "distance_km": 21.42,
+        "target_ground_m": 3392.1,
+        "target_height_m": 0.0
+      }
+    ]
+  },
+  "corridor": {
+    "length_km": 51.62,
+    "flight_alt_msl_m": 4400.0,
+    "safety_margin_m": 300.0,
+    "step_m": 90.0,
+    "n_samples": 575,
+    "terrain_min_m": 3240.5,
+    "terrain_max_m": 4475.4,
+    "min_clearance_m": -75.4,
+    "min_clearance_at_km": 44.79,
+    "max_clearance_m": 1159.5,
+    "n_violation_segments": 2,
+    "violation_length_km": 3.6,
+    "pct_below_margin": 7.0,
+    "terrain_violation": true
+  }
+}
